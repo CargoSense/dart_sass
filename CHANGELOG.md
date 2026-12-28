@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased
+
+  * Removes the `depth: 2` limit on the certificate chain when downloading Sass, so the install works now that GitHub sends a longer chain.
+
 ## v0.8.0 (2026-10-23)
 
 **Potentially breaking change:** Due to inconsistencies in upstream release names, you must specify a `:version` >= 1.74.1 on all platforms.
